@@ -6,13 +6,14 @@ This branch archives software collected from the organic electronics group's lab
 
 The archived `Saturation transfer-v2.vi` is a historical member of the same VI lineage as the [maintained LabVIEW 2016 version](https://github.com/OE-FET/Agilent-415X/blob/master/Custom/Thermoelectrics/Saturation%20transfer-v2.vi), first imported into Git on [2020-12-13](https://github.com/OE-FET/Agilent-415X/commit/7e361e7e330e97d75ebb4cf5f22e5cf74313b048). All recovered Drive snapshots report LabVIEW 2013 writer metadata and share internal VI identity and connector-panel records with the maintained copy. The source file modification dates establish the archival ordering, not verified historical development dates. No original author or commit date is inferred. The existing `v2` filename is kept to match the maintained VI; the source copy suffix `(1)` is recorded below rather than retained as a duplicate file.
 
-### Current archival snapshot: 2016-12-06
+### Current archival snapshot: 2018-04-19
 
-First recovered Low-Noise Rig copy. This is an archival import, not an original development commit.
+Compared with the 2016 Low-Noise snapshot, serialized block-diagram, front-panel, default-data and dependency-link resources differ at the same LabVIEW writer version. The exact functional differences cannot be established without native LabVIEW inspection.
 
 | Source modification date | Original Google Drive path relative to `Agilent 415X (sort)` | Bytes | SHA-256 |
 | --- | --- | ---: | --- |
 | 2016-12-06 | `Low-Noise Rig/ms2343vis/Current version/Saturation transfer-v2.vi` | 82706 | `7a7908443d67db23a7fc5874565d3189a401cab12cb92e6c5ac502743dbe1517` |
+| 2018-04-19 | `Cryo Rig/Saturation transfer-v2.vi` | 83842 | `bc5e03f50bd2bf37b7ea26ea31eeefcef75949ae17514eb1e5a5278b5070eebe` |
 
 ## Verification and limitations
 
