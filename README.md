@@ -1,17 +1,17 @@
-# Historical Agilent 415X SPA library — snapshot C
+# Historical Agilent 415X SPA library — snapshot A
 
 This is an archival checkout, not the maintained LabVIEW 2019 SP1 project on `master`. The Git parent/order records the archival import, not verified original development chronology or authorship.
 
-**Original library:** `New SPA program rev2 Mar07.llb`
+**Original library:** `SPA program Feb2008.llb`
 
 **Source locations (relative to the former Drive collection):**
-- `New SPA program rev2 Mar07.llb`
+- `SPA program Feb2008.llb`
 
-**Original LLB SHA-256:** `3ec17e42acaa2cf2f3b89056963f79080dc743997dedd05f0b3462f36de781f3`
+**Original LLB SHA-256:** `61402e2d05a6f1c7e35f9b390310a918917d26253f9284687d07f8db1cc7ef02`
 
-**Archive members:** 56 (all original filenames and bytes preserved).
+**Archive members:** 60 (all original filenames and bytes preserved).
 
-Root rev2 snapshot predominantly saved with LabVIEW 16; three named Ian/Kee frontends present relative to M. Retain each original member.
+February 2008-labelled feature set, subsequently resaved in LabVIEW 10 and 16. Comparison with C shows different member inventories, not a proven direct parent.
 
 ## Exact restoration
 
