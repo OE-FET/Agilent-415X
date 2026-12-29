@@ -1,17 +1,17 @@
-# Historical Agilent 415X SPA library — snapshot O
+# Historical Agilent 415X SPA library — snapshot B
 
 This is an archival checkout, not the maintained LabVIEW 2019 SP1 project on `master`. The Git parent/order records the archival import, not verified original development chronology or authorship.
 
 **Original library:** `SPA program Mar2009.llb`
 
 **Source locations (relative to the former Drive collection):**
-- `Cryo Rig/SPA labview Programmes/SPA program Mar2009.llb`
+- `SPA program Mar2009.llb`
 
-**Original LLB SHA-256:** `71dc8b843653a67684b73ad4ed042de6582b5f32a27159df13da5b7c6b09ead8`
+**Original LLB SHA-256:** `cf20775f5f798b3e9b3549a1f108cd0ef97a743f09e9945152b6ccabf397a45c`
 
 **Archive members:** 68 (all original filenames and bytes preserved).
 
-Cryo Rig Programmes snapshot: 63 identical members relative to N; five changed binaries retain diagram structures after accounting for layout differences.
+Root March 2009 snapshot predominantly LabVIEW 16: 16 identical members relative to O, 52 different writers; all 52 preserve diagram object identities and signal records; 18 have identical decoded block diagrams and front panels.
 
 ## Exact restoration
 
