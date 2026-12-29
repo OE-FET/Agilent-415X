@@ -1,18 +1,17 @@
-# Historical Agilent 415X SPA library — snapshot F
+# Historical Agilent 415X SPA library — snapshot M
 
 This is an archival checkout, not the maintained LabVIEW 2019 SP1 project on `master`. The Git parent/order records the archival import, not verified original development chronology or authorship.
 
-**Original library:** `New SPA program rev Mar07.llb`
+**Original library:** `New SPA program rev2 Mar07.llb`
 
 **Source locations (relative to the former Drive collection):**
-- `New SPA program rev Mar07.llb`
-- `Low-Noise Rig/ms2343vis/Current version/labview/New SPA program rev Mar07.llb`
+- `New Folder/New SPA program rev2 Mar07.llb`
 
-**Original LLB SHA-256:** `d2026694c90864e1cdb2dcc4aa6b7940c992ea14cbfbf0e660b401b720f65261`
+**Original LLB SHA-256:** `822585154872d5069244889a651444a7f81ddd7785f30cd8e9904ff6be41a22a`
 
-**Archive members:** 50 (all original filenames and bytes preserved).
+**Archive members:** 53 (all original filenames and bytes preserved).
 
-March 2007 revision: 11 same-writer binaries differ from E, including eight FPP-related VIs; one member omitted. Functional equivalence not established.
+March 2007 rev2: new display configuration and 300 nm frontends relative to E; output and transfer VIs reference the added display VI.
 
 ## Exact restoration
 
