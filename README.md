@@ -1,19 +1,17 @@
-# Historical Agilent 415X SPA library — snapshot I
+# Historical Agilent 415X SPA library — snapshot H
 
 This is an archival checkout, not the maintained LabVIEW 2019 SP1 project on `master`. The Git parent/order records the archival import, not verified original development chronology or authorship.
 
-**Original library:** `SPA program Mar2009.llb`
+**Original library:** `SPA program Apr2011.llb`
 
 **Source locations (relative to the former Drive collection):**
-- `SPA program Mar2009 (2).llb`
-- `New Folder/SPA program Mar2009.llb`
-- `Low-Noise Rig/ms2343vis/Current version/labview/New Folder/SPA program Mar2009.llb`
+- `SPA program Apr2011.llb`
 
-**Original LLB SHA-256:** `9c206cb976b2a9e229d22b6b5cf545ef3691711d608b1441005082dd4a2bd9fa`
+**Original LLB SHA-256:** `85d00aeb54ab90e9990106281f1f0b05cc195919f0367644fc01edaeaee36533`
 
-**Archive members:** 66 (all original filenames and bytes preserved).
+**Archive members:** 67 (all original filenames and bytes preserved).
 
-March 2009 original LabVIEW 7.1 family: stress and current sampling features, 15 additional files and two omitted relative to M; Text control.vi references these routines.
+April 2011-labelled LabVIEW 10 snapshot; compared with I, 12 identical members, 54 different writer versions, and Text control_2.vi added.
 
 ## Exact restoration
 
