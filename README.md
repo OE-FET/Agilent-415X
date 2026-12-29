@@ -17,3 +17,7 @@ Originally preserved in [impedance repository history](https://github.com/OE-FET
 ## Exact restoration
 
 Each library directory contains its own `llb-layout.json`, the original extracted VIs and `restore_llb.py`. Run `python restore_llb.py restored.llb` from within that directory. The restore helper verifies all individual contents and the final archive SHA-256. Each reconstructed LLB was verified byte-for-byte against the original during import. Original source aliases are recorded in its layout manifest. LabVIEW loading, external dependencies, functional comparison, and operation with instruments are not tested.
+
+## Pulsed bias stress instructions
+
+`Documentation/Instructions for pulsed bias stress.doc` is the original binary document found beside the low-noise laboratory SPA libraries. It was also preserved in [impedance repository history](https://github.com/OE-FET/HP-4192A-LF-Impedance-Analyzer/blob/0967f558889fd846fd652cc9ce9ca371967fb1eb/Instructions%20for%20pulsed%20bias%20stress.doc). The original Drive SHA-256 is `dca8e5047109d29c43039700746abf012fb9e621ed9b13d2bf8d682203de2a3f`; the document was not converted or modified.
