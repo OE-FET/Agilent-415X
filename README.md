@@ -66,3 +66,15 @@ The [historical-instrument-drivers](https://github.com/OE-FET/Agilent-415X/tree/
 | Agilent 415X Series project-style driver | 70 | [2438fbe](https://github.com/OE-FET/Agilent-415X/tree/2438fbecd852855288796a0e160ae17373c0b563) |
 
 The source Agilent 415X Series readme identifies revision 2.0 as based on revision 1.1 of the HP415xA driver. Same-name VI pairs show changes across writer versions, but the archived data does not prove functional equivalence. All original source locations, names (including nonportable LLB names), SHA-256 inventories and the vendor revision documentation are preserved. The original 32-bit Agilent DLL referenced by both hp4156b versions remains in Drive, as its redistribution terms have not been established. Native LabVIEW load/link, runtime and hardware testing were not performed.
+
+## Historical Riccardo–Deepak simultaneous sweep
+
+The [historical-riccardo-deepak-sweep](https://github.com/OE-FET/Agilent-415X/tree/historical-riccardo-deepak-sweep) branch preserves three distinct LabVIEW 2013 versions of the Riccardo–Deepak simultaneous drain- and gate-voltage sweep. These do not match the maintained saturation-transfer VI and are retained as a separate development line. The final snapshot includes the original 65 supporting files (58 instrument-driver VIs, one project-style driver library, and six Auke SPA 4155C helper VIs) in their original relative directory layout.
+
+| Source modification date | Original VI bytes | Verified archival commit |
+| --- | ---: | --- |
+| 2015-08-18 | 48,508 | [af7f5c3](https://github.com/OE-FET/Agilent-415X/tree/af7f5c307bd1bc76f674371fb215c1b5a23bfa7c) |
+| 2015-08-21 | 48,548 | [352a505](https://github.com/OE-FET/Agilent-415X/tree/352a50520668f316a51e5a9ebd77c02c2b4ead9c) |
+| 2015-08-24 | 47,920 | [4c45cf7](https://github.com/OE-FET/Agilent-415X/tree/4c45cf75011ea35d40f4d6417c542887343dd46b) |
+
+The first two recovered copies differ in decoded block diagram and front-panel resources; the second and third share the decoded block diagram and default data but differ in front-panel and dependency-link resources. Source modification dates are used for archival ordering, not claimed as original development or commit dates. All 68 distinct source binaries were verified against their original SHA-256 values and archived Git blob IDs. The earlier sweep versions remain in Git history; the latest and its original dependencies occupy the final archive tree. Native LabVIEW loading, dependency relinking, execution and hardware operation have not been tested.
