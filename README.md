@@ -1,17 +1,17 @@
-# Historical Agilent 415X SPA library — snapshot R
+# Historical Agilent 415X SPA library — snapshot C
 
 This is an archival checkout, not the maintained LabVIEW 2019 SP1 project on `master`. The Git parent/order records the archival import, not verified original development chronology or authorship.
 
 **Original library:** `New SPA program rev2 Mar07.llb`
 
 **Source locations (relative to the former Drive collection):**
-- `Low-Noise Rig/ms2343vis/Current version/labview/New Folder/New SPA program rev2 Mar07.llb`
+- `New SPA program rev2 Mar07.llb`
 
-**Original LLB SHA-256:** `1fb347849f6093262d353b99e5f2ab49408bacf49c5e7b8317e0654aaf5eb902`
+**Original LLB SHA-256:** `3ec17e42acaa2cf2f3b89056963f79080dc743997dedd05f0b3462f36de781f3`
 
-**Archive members:** 53 (all original filenames and bytes preserved).
+**Archive members:** 56 (all original filenames and bytes preserved).
 
-LabVIEW 13.0.1 copy of rev2: 17 of 53 members identical to L; 35 directly comparable diagram structures retain object identities and signal records. One old-format member is unresolved.
+Root rev2 snapshot predominantly saved with LabVIEW 16; three named Ian/Kee frontends present relative to M. Retain each original member.
 
 ## Exact restoration
 
