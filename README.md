@@ -39,3 +39,16 @@ The March 2007 rev2 family introduced additional display configuration and speci
 ## Earlier instrument and current-versus-time libraries
 
 The [historical-legacy-drivers](https://github.com/OE-FET/Agilent-415X/tree/historical-legacy-drivers) branch preserves the original HP 4145B SPA library (13 VIs), the current-versus-time SPA driver library (17 VIs), and the original pulsed bias stress instructions. Both libraries were restored byte-for-byte from the extracted VI collections and their compact layout records. They are independent archival collections, not replacements for the maintained 415X project. Their original copies were also identified in older history of the [HP 4192A LF Impedance Analyzer repository](https://github.com/OE-FET/HP-4192A-LF-Impedance-Analyzer).
+
+## Historical standalone SPA 4155C programs
+
+The [historical-spa-4155c-programs](https://github.com/OE-FET/Agilent-415X/tree/historical-spa-4155c-programs) branch preserves four original standalone VI directories from the group's cryogenic and low-noise setups. All 290 original file occurrences represent 139 distinct VI binaries: seven were already present in the earlier LLB snapshots. Each import commit preserves original filenames and bytes and includes a SHA-256 inventory; all four Git trees were checked against the Drive inventories.
+
+| Original snapshot | VIs | Archive commit |
+| --- | ---: | --- |
+| Cryo standalone SPA 4155C Programs | 71 | [600a126](https://github.com/OE-FET/Agilent-415X/tree/600a1261bc681f1e4ac2953ebda3443eaf31ccad) |
+| Cryo conductivity SPA 4155C Programs | 73 | [3fe8199](https://github.com/OE-FET/Agilent-415X/tree/3fe8199e8629ac9c322b1b7d75848636f4f8ed53) |
+| Cryo SPA labview Programmes | 73 | [bfafec4](https://github.com/OE-FET/Agilent-415X/tree/bfafec44151f566de23053b00d5324e1f56abb16) |
+| Low-Noise conductivity SPA 4155C Programs | 73 | [721cede](https://github.com/OE-FET/Agilent-415X/tree/721cedec3e2dc4418be504d5fb561570064ef2ca) |
+
+The two Cryo conductivity/programmes directories share 70 of 73 VIs byte-for-byte; the three binary differences have identical decoded diagram, front panel and default-data sections and differ in metadata/link records. The Low-Noise directory shares 50 of 73 VIs with Cryo conductivity; the other 23 were written by LabVIEW 16 rather than 13. The standalone Cryo snapshot contains distinct same-writer diagram, panel and default-data changes as well as differences in writer versions and membership. No precise original chronology, authorship, functional equivalence or valid dependency relinking is claimed. Archive commits follow a comparison-oriented import sequence rather than a verified historic development timeline. The maintained project remains on `master`.
