@@ -1,17 +1,17 @@
-# Historical Agilent 415X SPA library — snapshot H
+# Historical Agilent 415X SPA library — snapshot G
 
 This is an archival checkout, not the maintained LabVIEW 2019 SP1 project on `master`. The Git parent/order records the archival import, not verified original development chronology or authorship.
 
-**Original library:** `SPA program Apr2011.llb`
+**Original library:** `SPA program May2012.llb`
 
 **Source locations (relative to the former Drive collection):**
-- `SPA program Apr2011.llb`
+- `SPA program May2012.llb`
 
-**Original LLB SHA-256:** `85d00aeb54ab90e9990106281f1f0b05cc195919f0367644fc01edaeaee36533`
+**Original LLB SHA-256:** `5519d055f4ac7405f997d24d6f1fea517554ccaa74d56729d9401137d7b629af`
 
-**Archive members:** 67 (all original filenames and bytes preserved).
+**Archive members:** 66 (all original filenames and bytes preserved).
 
-April 2011-labelled LabVIEW 10 snapshot; compared with I, 12 identical members, 54 different writer versions, and Text control_2.vi added.
+May 2012-labelled LabVIEW 10 snapshot: same member inventory as I, 29 identical and 37 different writer versions. Not necessarily a direct descendant of H.
 
 ## Exact restoration
 
