@@ -1,17 +1,17 @@
-# Historical Agilent 415X SPA library — snapshot N
+# Historical Agilent 415X SPA library — snapshot K
 
 This is an archival checkout, not the maintained LabVIEW 2019 SP1 project on `master`. The Git parent/order records the archival import, not verified original development chronology or authorship.
 
 **Original library:** `SPA program Mar2009.llb`
 
 **Source locations (relative to the former Drive collection):**
-- `Cryo Rig/SPA program Mar2009.llb`
+- `Testing Rig/SPA program Mar2009.llb`
 
-**Original LLB SHA-256:** `0dd2969affbfa4620b5d1801aad45598a47df3e52c92ffd60aedd364933d4be9`
+**Original LLB SHA-256:** `790ed1d5f67ad54537b2929a54fda7c34cf8a22ca7b025093bbc1f3e5798c6f8`
 
 **Archive members:** 68 (all original filenames and bytes preserved).
 
-Cryo Rig snapshot: 65 identical members relative to Q, two non-identical shared members and added Text control2.vi. This filename is not proven equivalent to Text control_2.vi.
+Testing Rig snapshot: 56 identical members relative to N; 12 changed binaries retain diagram structures after accounting for layout differences. Keep changed frontend default data.
 
 ## Exact restoration
 
