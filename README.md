@@ -35,3 +35,7 @@ The original LLB can also be restored byte-for-byte from each checkout: `python 
 | SPA program Mar2009 (root, LabVIEW 16) | 68 | [8bdff36](https://github.com/OE-FET/Agilent-415X/tree/8bdff36b0d0a5fa2e36394ca3f228e5398be8886) |
 
 The March 2007 rev2 family introduced additional display configuration and specialized frontends. The March 2009 family expanded current/voltage/pulsed stress and sampling functionality. Several LabVIEW 10, 13 and 16 copies appear to be upgrades or rig-specific resaves; matching diagram structures do not prove identical functionality or default instrument settings. Distinct binaries and configurations were therefore preserved rather than discarded.
+
+## Earlier instrument and current-versus-time libraries
+
+The [historical-legacy-drivers](https://github.com/OE-FET/Agilent-415X/tree/historical-legacy-drivers) branch preserves the original HP 4145B SPA library (13 VIs), the current-versus-time SPA driver library (17 VIs), and the original pulsed bias stress instructions. Both libraries were restored byte-for-byte from the extracted VI collections and their compact layout records. They are independent archival collections, not replacements for the maintained 415X project. Their original copies were also identified in older history of the [HP 4192A LF Impedance Analyzer repository](https://github.com/OE-FET/HP-4192A-LF-Impedance-Analyzer).
