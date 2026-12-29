@@ -1,12 +1,10 @@
-# hp4156b LabVIEW 7.1
+# hp4156b LabVIEW 8.1 LLB
 
 Original source locations relative to `Agilent 415X (sort)`:
 
-- `Cryo Rig/SPA labview Programmes/4155C`
-- `Cryo Rig/conductivityvi/4155C`
-- `Low-Noise Rig/ms2343vis/conductivityvi/4155C`
+- `Cryo Rig/SPA labview Programmes/4156B/hp4156b.llb`
 
-All three source directories have exactly the same 65 filenames and file bytes. All VIs have LabVIEW 7.1 writer metadata, and refer to the Agilent hp4156b_32.dll. Original loose filenames (including forcePulse.vi, Voltage.vi and hp4156b OPC.vi) are retained. The later extracted LabVIEW 8.1 LLB snapshot is recorded in a separate import commit; actual development ancestry is not established.
+The original hp4156b.llb contains 65 LabVIEW 8.1 VIs. Every member corresponds to a loose LabVIEW 7.1 driver file by original name or the three documented aliases; all 65 have identical decoded icon resources, but none has identical binary contents, decoded block diagram, panel or serialized default data. Older-format differences may include conversion effects; functionality is untested. To handle nonportable original members, three extraction names encode reserved characters with percent escapes; llb-layout.json retains the precise original member names and layout. Run `python restore_llb.py restored.llb` in this directory to reconstruct the original LLB. The reconstructed container was verified byte-for-byte against SHA-256 `6e47c70147f17550b6debecbcc6db9db6fd04cbabd6e429fc6ecc4f8f83de52b`. The older loose version is preserved at the prior commit, not duplicated here.
 
 The archive preserves original bytes. Runtime, dependency relinking, native LabVIEW VI Compare and hardware operation were not tested.
 ## External dependency
