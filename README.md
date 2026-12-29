@@ -78,3 +78,19 @@ The [historical-riccardo-deepak-sweep](https://github.com/OE-FET/Agilent-415X/tr
 | 2015-08-24 | 47,920 | [4c45cf7](https://github.com/OE-FET/Agilent-415X/tree/4c45cf75011ea35d40f4d6417c542887343dd46b) |
 
 The first two recovered copies differ in decoded block diagram and front-panel resources; the second and third share the decoded block diagram and default data but differ in front-panel and dependency-link resources. Source modification dates are used for archival ordering, not claimed as original development or commit dates. All 68 distinct source binaries were verified against their original SHA-256 values and archived Git blob IDs. The earlier sweep versions remain in Git history; the latest and its original dependencies occupy the final archive tree. Native LabVIEW loading, dependency relinking, execution and hardware operation have not been tested.
+
+## Historical thermoelectric measurements
+
+The [historical-thermoelectrics](https://github.com/OE-FET/Agilent-415X/tree/historical-thermoelectrics) branch preserves the recovered earlier thermoelectric measurement VIs. The maintained files remain under [Custom/Thermoelectrics](Custom/Thermoelectrics).
+
+### Saturation transfer
+
+Three LabVIEW 2013 snapshots of `Saturation transfer-v2.vi` share internal identity and connector-panel records with the maintained LabVIEW 2016 VI. The source file modification dates give the archival ordering, not verified original development dates.
+
+| Source modification date | Source rig | Verified archival commit |
+| --- | --- | --- |
+| 2016-12-06 | Low-Noise | [af0ec4c](https://github.com/OE-FET/Agilent-415X/tree/af0ec4c4826d97eab8e02df2dfa3a5e63fa72d87) |
+| 2018-04-19 | Cryo | [fc52e55](https://github.com/OE-FET/Agilent-415X/tree/fc52e554cbb07ac12bbe20565bdd78f6fc551a90) |
+| 2019-02-14 | Cryo (SPA labview Programmes) | [6d942df](https://github.com/OE-FET/Agilent-415X/tree/6d942df1f26cf16b3455b57dee19eb76dac366c7) |
+
+The 2018 and 2019 copies represent the same measurement implementation, as confirmed by the user; the decoded default-data resource differs only in seven bytes encoding an initialization value that changed from 0.001 to 0.01. Other serialized resource differences do not establish changed measurement logic. The 2016 snapshot has additional resource differences whose precise functional significance is unverified. All three binaries are byte-verified in Git history under a stable filename; only the latest historical snapshot is present in the archival working tree. LabVIEW loading, dependency resolution and hardware execution have not been tested.
