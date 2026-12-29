@@ -1,17 +1,18 @@
-# Historical Agilent 415X SPA library — snapshot Q
+# Historical Agilent 415X SPA library — snapshot P
 
 This is an archival checkout, not the maintained LabVIEW 2019 SP1 project on `master`. The Git parent/order records the archival import, not verified original development chronology or authorship.
 
 **Original library:** `SPA program Mar2009.llb`
 
 **Source locations (relative to the former Drive collection):**
-- `Low-Noise Rig/ms2343vis/Current version/labview/SPA program Mar2009.llb`
+- `Cryo Rig/conductivityvi/SPA program Mar2009.llb`
+- `Low-Noise Rig/ms2343vis/conductivityvi/SPA program Mar2009.llb`
 
-**Original LLB SHA-256:** `8987bef3162baee2799b122c2e80bb57bf74d584f18a0afc9ffb6375ab22fa5a`
+**Original LLB SHA-256:** `33f90a11aa9f95d1af2ad20d46dcf762643dccc322b713b49e67fa10b178986f`
 
-**Archive members:** 67 (all original filenames and bytes preserved).
+**Archive members:** 66 (all original filenames and bytes preserved).
 
-Low-Noise Rig March 2009 snapshot: relative to G, 5 identical and 61 different writer versions; adds Frontend FPP_Kee_modified.vi. Mostly LabVIEW 13.
+Conductivity variant: 33 identical members relative to Q, 32 newer-format changed diagrams retain object identities and signal records; one Kee frontend absent. Preserve default-data differences.
 
 ## Exact restoration
 
