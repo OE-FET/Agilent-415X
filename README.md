@@ -1,18 +1,17 @@
-# Historical Agilent 415X SPA library — snapshot P
+# Historical Agilent 415X SPA library — snapshot N
 
 This is an archival checkout, not the maintained LabVIEW 2019 SP1 project on `master`. The Git parent/order records the archival import, not verified original development chronology or authorship.
 
 **Original library:** `SPA program Mar2009.llb`
 
 **Source locations (relative to the former Drive collection):**
-- `Cryo Rig/conductivityvi/SPA program Mar2009.llb`
-- `Low-Noise Rig/ms2343vis/conductivityvi/SPA program Mar2009.llb`
+- `Cryo Rig/SPA program Mar2009.llb`
 
-**Original LLB SHA-256:** `33f90a11aa9f95d1af2ad20d46dcf762643dccc322b713b49e67fa10b178986f`
+**Original LLB SHA-256:** `0dd2969affbfa4620b5d1801aad45598a47df3e52c92ffd60aedd364933d4be9`
 
-**Archive members:** 66 (all original filenames and bytes preserved).
+**Archive members:** 68 (all original filenames and bytes preserved).
 
-Conductivity variant: 33 identical members relative to Q, 32 newer-format changed diagrams retain object identities and signal records; one Kee frontend absent. Preserve default-data differences.
+Cryo Rig snapshot: 65 identical members relative to Q, two non-identical shared members and added Text control2.vi. This filename is not proven equivalent to Text control_2.vi.
 
 ## Exact restoration
 
