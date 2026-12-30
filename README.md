@@ -78,11 +78,13 @@ The Cryo and Low-Noise thermometer variants are preserved in separate source-rig
 
 | Source modified (UTC) | Original path relative to `Agilent 415X (sort)` | Archive path | LabVIEW writer | Bytes | Import commit |
 | --- | --- | --- | --- | ---: | --- |
-| 2016-01-29T11:31:25.579Z | `Cryo Rig/SPA labview Programmes/Pt_Thermometer_IVcurves.vi` | `Platinum thermometer/Cryo/Pt_Thermometer_IVcurves.vi` | 2013 SP1 | 146487 | This import |
+| 2016-01-29T11:31:25.579Z | `Cryo Rig/SPA labview Programmes/Pt_Thermometer_IVcurves.vi` | `Platinum thermometer/Cryo/Pt_Thermometer_IVcurves.vi` | 2013 SP1 | 146487 | [c0cf87f](https://github.com/OE-FET/Agilent-415X/tree/c0cf87f6e9f7fb576a0676af90f2cdb8502c37e6) |
+| 2016-08-24T11:04:48.000Z | `Low-Noise Rig/ms2343vis/Current version/Pt_Thermometer_IVcurves.vi` | `Platinum thermometer/Low-Noise/Pt_Thermometer_IVcurves.vi` | 2013 SP1 | 128843 | This import |
 
 ### Resource comparisons
 
 - **`Platinum thermometer/Cryo/Pt_Thermometer_IVcurves.vi`:** The Cryo `Pt_Thermometer_IVcurves.vi` has a substantially different decoded block diagram (25,756 bytes) from the Low-Noise copy (21,511 bytes), despite both reporting LabVIEW 2013 SP1. Their diagram and front-panel byte-sequence alignment ratios are 57.791% and 74.308%; the connector-panel record matches but the NUID, SUID and BNID identity records differ. Both include hot/cold platinum thermometer references; the Cryo copy labels SMU1/SMU2 as hot and SMU3/SMU4 as cold (SMU: source-measure unit). The Cryo copy also differs substantially from the maintained LabVIEW 2016 thermometer VI. These differences justify preserving the Cryo version independently; exact circuit configuration and functional differences are unverified.
+- **`Platinum thermometer/Low-Noise/Pt_Thermometer_IVcurves.vi`:** The Low-Noise `Pt_Thermometer_IVcurves.vi` has matching NUID, SUID, BNID and connector-panel records with the maintained LabVIEW 2016 [thermometer VI](https://github.com/OE-FET/Agilent-415X/blob/master/Custom/Thermoelectrics/Pt_Thermometer_IVcurves.vi), with 99.909% decoded diagram and 99.878% front-panel alignment ratios. Against the [previously archived Low-Noise copy](https://github.com/OE-FET/Agilent-415X/blob/721cedec3e2dc4418be504d5fb561570064ef2ca/Pt_Thermometer_IVcurves.vi), the decoded 21,511-byte diagram and identity/connector resources are identical; the panels align at 99.970%. The 1,929-byte default-data records differ at 294 byte positions, and dependency-link resources differ. Thus the original is not byte-identical and its saved configuration may differ; its separate preservation does not imply a changed algorithm.
 
 As above, similarity percentages describe serialized byte sequences, not functional equivalence; the native LabVIEW programs and hardware have not been tested. The four original files are distinct from the previously inspected repository binaries.
 
