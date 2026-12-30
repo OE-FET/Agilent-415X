@@ -1,9 +1,7 @@
-# HP415xA LabVIEW 7.1
+# HP415xA driver
 
-Original source locations relative to `Agilent 415X (sort)`:
+Legacy LabVIEW 7.1 instrument-control VIs for the HP 415X semiconductor parameter analyzer family. The library includes initialization, configuration, data transfer, measurement operation and instrument-status functions.
 
-- `Cryo Rig/SPA labview Programmes/4155A`
+Open the getting-started or application VIs in a compatible LabVIEW installation with the required instrument communication support. The later project-style driver was based on the HP415xA driver family, but the exact revision of this collection is unverified. The two families should not be treated as interchangeable.
 
-The 60 original LabVIEW 7.1 VIs of the HP415xA driver are preserved as supplied. The separate project-style driver readme identifies its revision 2.0 as based on revision 1.1 of the LabVIEW 7.0 hp415xa driver. The source archive does not establish the exact revision number of this 7.1 snapshot. There are 31 matching basenames after removing the HP415xA prefix and ignoring case, with no identical decoded icon or diagram sections among those pairs; the families should not be treated as drop-in equivalents.
-
-The archive preserves original bytes. Runtime, dependency relinking, native LabVIEW VI Compare and hardware operation were not tested.
+For the maintained project, see [master](https://github.com/OE-FET/Agilent-415X/tree/master). Loading, relinking and hardware operation have not been verified.

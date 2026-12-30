@@ -1,11 +1,5 @@
-# HP 4155C LabVIEW 8.6
+# HP 4155C
 
-Original source locations relative to `Agilent 415X (sort)`:
+[4155C.vi](4155C.vi) is a standalone LabVIEW 8.6 VI associated with the HP 4155C semiconductor parameter analyzer. It is retained for reference and possible compatibility with earlier measurement software. Its precise function and dependency relationship to the other driver families have not been established.
 
-- `Cryo Rig/SPA labview Programmes/HP 4155C`
-- `Cryo Rig/conductivityvi/HP 4155C`
-- `Low-Noise Rig/ms2343vis/conductivityvi/HP 4155C`
-
-The three source folders contain the same sole file, 4155C.vi, with matching bytes and LabVIEW 8.6 writer metadata. It is preserved separately because its exact relationship to the other drivers is not established.
-
-The archive preserves original bytes. Runtime, dependency relinking, native LabVIEW VI Compare and hardware operation were not tested.
+Use a compatible LabVIEW installation for inspection. Loading and instrument operation have not been verified. For the maintained project, see [master](https://github.com/OE-FET/Agilent-415X/tree/master).
