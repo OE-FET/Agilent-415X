@@ -5,8 +5,8 @@ Legacy Agilent 4155C LabVIEW applications for conductivity measurements using fo
 ## Applications
 
 - `Frontend FPP.vi` and `Frontend FPP_modified.vi`: general four-point probe measurement frontends.
-- `Frontend FPP_Ian_modified.vi`, `Frontend FPP_Kee_modified.vi` and `Frontend FPP_LLL_modified.vi`: individually modified frontends. LLL refers to Lianglun Lai; his and Kee's VIs are closely related, but the precise derivation and functional differences are unverified.
-- `Frontend FPP_vdp_Ian_modified.vi`: Ian's van der Pauw frontend.
+- `Frontend FPP_Ian_modified.vi`, `Frontend FPP_Kee_modified.vi` and `Frontend FPP_LLL_modified.vi`: modified frontends identified with Ian Jacobs (Ian), Keehoon Kang (Kee) and Lianglun Lai (LLL), respectively. Lai's and Kang's VIs are closely related, but the precise derivation and functional differences are unverified.
+- `Frontend FPP_vdp_Ian_modified.vi`: Ian Jacobs's van der Pauw frontend.
 - The eight `4155C ... FPP.vi` helpers implement SMU configuration, transfer/output sweeps, sampling and measurement data assembly.
 
 ## Requirements and earlier versions
