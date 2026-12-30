@@ -28,7 +28,8 @@ The import sequence follows observed source modification times (UTC), not a veri
 | 2018-12-02T12:14:30.994Z | `Low-Noise Rig/ij255/Thermopower-v2.vi` | `Thermopower/ij255/Thermopower-v2.vi` | 2013 | 102886 | [4f450b7](https://github.com/OE-FET/Agilent-415X/tree/4f450b761a92309cc614924254451e5bd1d8e2f1) |
 | 2019-02-18T18:00:55.351Z | `Low-Noise Rig/ms2343vis/Current version/Thermopower-v2.vi` | `Thermopower/ms2343vis/Thermopower-v2.vi` | 2016 | 133394 | [1aad499](https://github.com/OE-FET/Agilent-415X/tree/1aad4993a61d0db1d78274220bdaf9b46a572bcd) |
 | 2019-02-18T18:12:39.481Z | `Low-Noise Rig/ms2343vis/Current version/Thermopower-v2_SMU1noRangespec.vi` | `Thermopower/ms2343vis/Thermopower-v2_SMU1noRangespec.vi` | 2016 | 132570 | [f82dbaf](https://github.com/OE-FET/Agilent-415X/tree/f82dbaf91a2d73ffe6621a8b0b8a716e75461bb5) |
-| 2019-02-18T18:26:20.000Z | `Low-Noise Rig/ms2343vis/Current version/Thermopower-v2-SMU1norangespec.vi` | `Thermopower/ms2343vis/Thermopower-v2-SMU1norangespec.vi` | 2013 | 129742 | This import |
+| 2019-02-18T18:26:20.000Z | `Low-Noise Rig/ms2343vis/Current version/Thermopower-v2-SMU1norangespec.vi` | `Thermopower/ms2343vis/Thermopower-v2-SMU1norangespec.vi` | 2013 | 129742 | [b0cb246](https://github.com/OE-FET/Agilent-415X/tree/b0cb246aef8d38bc7dee25d407c03709f83714a9) |
+| 2019-03-05T17:13:07.680Z | `Low-Noise Rig/ms2343vis/Current version/Thermopower-v2 - Copy.vi` | `Thermopower/ms2343vis/Thermopower-v2 - Copy.vi` | 2016 | 132769 | This import |
 
 ### Resource comparisons
 
@@ -37,6 +38,7 @@ The import sequence follows observed source modification times (UTC), not a veri
 - **`Thermopower/ms2343vis/Thermopower-v2.vi`:** The ms2343vis base copy was stored by LabVIEW 2016. Preserve it separately from the LabVIEW 2013 ij255 same-name file because identity, diagrams, panels and defaults differ and direct lineage is not established.
 - **`Thermopower/ms2343vis/Thermopower-v2_SMU1noRangespec.vi`:** The underscore-named `SMU1noRangespec` variant shares the decoded dependency-link records LIbd and LIvi and connector-panel resource with the ms2343vis base copy, but differs in decoded diagram, panel and default data even though both report LabVIEW 2016.
 - **`Thermopower/ms2343vis/Thermopower-v2-SMU1norangespec.vi`:** The hyphen-named `SMU1norangespec` copy reports LabVIEW 2013. Its NUID, SUID, BNID and connector-panel resources match the existing LabVIEW 2016 copy in `Old versions/Thermoelectrics`, but the stored diagram, panel and defaults differ. The specific meaning of the range-related modification is not established.
+- **`Thermopower/ms2343vis/Thermopower-v2 - Copy.vi`:** The March `- Copy` binary was saved in LabVIEW 2016. It differs in decoded diagrams, panels and default data from the other two recovered LabVIEW 2016 files. Its filename suggests a copy operation, but direct derivation, supersession and functional differences have not been established.
 
 All imported binary bytes are unchanged; SHA-256 checksums of this tree are recorded in `SHA256SUMS`. The related maintained and old versions have distinct binary contents. Differences in serialized resources do not establish functional differences or support changing the maintained code.
 
