@@ -94,3 +94,15 @@ Three LabVIEW 2013 snapshots of `Saturation transfer-v2.vi` share internal ident
 | 2019-02-14 | Cryo (SPA labview Programmes) | [6d942df](https://github.com/OE-FET/Agilent-415X/tree/6d942df1f26cf16b3455b57dee19eb76dac366c7) |
 
 The 2018 and 2019 copies represent the same measurement implementation, as confirmed by the user; the decoded default-data resource differs only in seven bytes encoding an initialization value that changed from 0.001 to 0.01. Other serialized resource differences do not establish changed measurement logic. The 2016 snapshot has additional resource differences whose precise functional significance is unverified. All three binaries are byte-verified in Git history under a stable filename; only the latest historical snapshot is present in the archival working tree. LabVIEW loading, dependency resolution and hardware execution have not been tested.
+
+## Historical standalone frontends
+
+The [historical-frontends](https://github.com/OE-FET/Agilent-415X/tree/historical-frontends) branch preserves three recovered standalone `Frontend.vi` binaries distinct from those already archived and from the maintained frontends on `master`. Each replaces the same filename in source modification-date order, with all original bytes retained and verified in Git history.
+
+| Source modified (UTC) | Original source | LabVIEW writer | Verified import |
+| --- | --- | --- | --- |
+| 2015-03-18 | Cryo Rig/SPA labview Programmes | 2013 SP1 | [0c8a87a](https://github.com/OE-FET/Agilent-415X/tree/0c8a87a8f53f8ddd4768e75b172a30604a9c47a6) |
+| 2017-05-18 | Low-Noise Rig/ms2343vis/Current version | 2013 SP1 | [3ce5d2b](https://github.com/OE-FET/Agilent-415X/tree/3ce5d2bb5d05a89c9054506f41425d14940d0250) |
+| 2018-06-20 | Root of Agilent 415X (sort) | 2013 | [7dc76cf](https://github.com/OE-FET/Agilent-415X/tree/7dc76cfdb28b83205176633e11ae21694b128c4d) |
+
+The 2017 and 2018 files share internal node and connector-panel identity records and identical printable diagram strings, but differ in serialized diagram, panel, defaults, graph axis labels and dependency links. The 2015 file is closely related, with fewer identity records and a much smaller default-data section. The snapshots' exact development order and functional equivalence remain unverified. All 14 identified project-specific helper VI names exist in candidate historical archives documented in the branch README; native LabVIEW loading, relinking and hardware operation have not been tested. No maintained VI was changed.
