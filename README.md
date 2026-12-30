@@ -48,11 +48,13 @@ These recovered programs concern thermoelectric sensor calibration and resistanc
 
 | Source modified (UTC) | Original path relative to `Agilent 415X (sort)` | Archive path | LabVIEW writer | Bytes | Import commit |
 | --- | --- | --- | --- | ---: | --- |
-| 2016-04-29T09:23:09.677Z | `Cryo Rig/SPA labview Programmes/Sensor-Resistance-Sweep.vi` | `Sensor resistance and Seebeck/Cryo/Sensor-Resistance-Sweep.vi` | 2013 SP1 | 95151 | This import |
+| 2016-04-29T09:23:09.677Z | `Cryo Rig/SPA labview Programmes/Sensor-Resistance-Sweep.vi` | `Sensor resistance and Seebeck/Cryo/Sensor-Resistance-Sweep.vi` | 2013 SP1 | 95151 | [984b201](https://github.com/OE-FET/Agilent-415X/tree/984b2012e177b465affae555b021b13238003813) |
+| 2016-04-29T13:17:51.990Z | `Cryo Rig/SPA labview Programmes/Sensor-Resistance-Sampling.vi` | `Sensor resistance and Seebeck/Cryo/Sensor-Resistance-Sampling.vi` | 2013 SP1 | 82990 | This import |
 
 ### Resource comparisons
 
 - **`Sensor resistance and Seebeck/Cryo/Sensor-Resistance-Sweep.vi`:** Embedded labels and dependency links refer to sweep configuration and two-point platinum/gold sensor resistance (SMU1 and SMU2), heater voltage and power. Preserve as a distinct sweep implementation, not a superseded sampling version.
+- **`Sensor resistance and Seebeck/Cryo/Sensor-Resistance-Sampling.vi`:** The decoded Cryo and Low-Noise same-name sampling diagrams match approximately 89.439% and panels 99.018% by the sequence-alignment metric below. The two share a connector-panel resource but differ in internal identity, diagram, dependency links and default-data resources despite both reporting LabVIEW 2013 SP1. Direct derivation and functional equivalence are not established.
 
 Similarity percentages are descriptive byte-sequence alignment ratios (Python SequenceMatcher with autojunk enabled) for decoded LabVIEW resources, not semantic code equivalence or measurements of program functionality. The very close diagrams and panels, matched identity and repeated pattern of small diagram/panel length increases across the three Low-Noise source/repository pairs support a probable LabVIEW 2013-to-2016 conversion or resave; they do not establish that all differences arose from conversion, especially given the distinct serialized default-data records. Embedded labels and dependency references identify apparent measurement roles but are not substitutes for native LabVIEW inspection, dependency relinking or instrument tests.
 
