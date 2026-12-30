@@ -55,17 +55,17 @@ The two Cryo conductivity/programmes directories share 70 of 73 VIs byte-for-byt
 
 ## Historical instrument drivers
 
-The [historical-instrument-drivers](https://github.com/OE-FET/Agilent-415X/tree/historical-instrument-drivers) branch preserves nine original source directories (329 file occurrences). The three 65-file hp4156b loose folders and three one-file HP 4155C folders were exact duplicates. The original hp4156b LLB (65 VIs) can be reconstructed byte-for-byte from its extracted VIs and compact layout record; the older LabVIEW 7.1 loose variant is preserved in the earlier snapshot rather than alongside the newer LabVIEW 8.1 variant in the working tree.
+The [historical-instrument-drivers](https://github.com/OE-FET/Agilent-415X/tree/historical-instrument-drivers) branch initially consolidated nine original source directories (329 file occurrences). The three 65-file hp4156b loose folders and three one-file HP 4155C folders were exact duplicates. The DLL-dependent hp4156b LabVIEW 7.1 and 8.1 collections have since been retired from the branch working tree; their original snapshots remain in Git history. The 8.1 LLB (65 VIs) can still be reconstructed byte-for-byte from the extracted VIs and compact layout record at its import commit.
 
 | Original snapshot | Files / internal VIs | Verified import |
 | --- | ---: | --- |
 | HP415xA LabVIEW 7.1 | 60 | [b7a6181](https://github.com/OE-FET/Agilent-415X/tree/b7a618115c5ff6a2d400366e30acefa13156f24b) |
-| hp4156b LabVIEW 7.1 | 65 | [5dfe60f](https://github.com/OE-FET/Agilent-415X/tree/5dfe60fc38d69e85fa896256561e9e85013d1e27) |
-| hp4156b LabVIEW 8.1 LLB | 65 | [3c7e5d4](https://github.com/OE-FET/Agilent-415X/tree/3c7e5d4824832acade5280938b90260ee86f2879) |
+| hp4156b LabVIEW 7.1 (retired; Git history only) | 65 | [5dfe60f](https://github.com/OE-FET/Agilent-415X/tree/5dfe60fc38d69e85fa896256561e9e85013d1e27) |
+| hp4156b LabVIEW 8.1 LLB (retired; Git history only) | 65 | [3c7e5d4](https://github.com/OE-FET/Agilent-415X/tree/3c7e5d4824832acade5280938b90260ee86f2879) |
 | HP 4155C LabVIEW 8.6 | 1 | [275e593](https://github.com/OE-FET/Agilent-415X/tree/275e5935cbfb29379195479fc6f30ce766bf7764) |
 | Agilent 415X Series project-style driver | 70 | [2438fbe](https://github.com/OE-FET/Agilent-415X/tree/2438fbecd852855288796a0e160ae17373c0b563) |
 
-The source Agilent 415X Series readme identifies revision 2.0 as based on revision 1.1 of the HP415xA driver. Same-name VI pairs show changes across writer versions, but the archived data does not prove functional equivalence. All original source locations, names (including nonportable LLB names), SHA-256 inventories and the vendor revision documentation are preserved. The original 32-bit Agilent DLL referenced by both hp4156b versions remains in Drive, as its redistribution terms have not been established. Native LabVIEW load/link, runtime and hardware testing were not performed.
+The source Agilent 415X Series readme identifies revision 2.0 as based on revision 1.1 of the HP415xA driver. Same-name VI pairs show changes across writer versions, but the archived data does not prove functional equivalence. All original source locations, names (including nonportable LLB names), SHA-256 inventories and the vendor revision documentation are preserved. The original proprietary 32-bit Agilent DLL referenced by both hp4156b versions was never added to the public repository and is being retired along with those obsolete wrappers. The maintained project and other historical driver families remain unchanged. Native LabVIEW load/link, runtime and hardware testing were not performed.
 
 ## Historical Riccardo–Deepak simultaneous sweep
 
