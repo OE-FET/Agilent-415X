@@ -16,6 +16,22 @@ The user confirmed this is the same measurement implementation as the 2018 Cryo 
 | 2018-04-19 | `Cryo Rig/Saturation transfer-v2.vi` | 83842 | `bc5e03f50bd2bf37b7ea26ea31eeefcef75949ae17514eb1e5a5278b5070eebe` |
 | 2019-02-14 | `Cryo Rig/SPA labview Programmes/Saturation transfer-v2(1).vi` | 82665 | `774e7f8ece107797f537298c73b896303c51d08e28f84d5ef2a5b82fa01fc212` |
 
+## Thermopower
+
+The source collection contains earlier thermopower measurement VIs. According to the original repository consolidator's recollection, laboratory group members identified the thermoelectric files they considered the latest, and those selections were consolidated into the existing project. The maintained [thermoelectric folder](https://github.com/OE-FET/Agilent-415X/tree/master/Custom/Thermoelectrics), including [the heat0V variant](https://github.com/OE-FET/Agilent-415X/blob/master/Custom/Thermoelectrics/Thermopower-v2-SMU1norangespec-heat0V.vi), remains authoritative for the maintained software. Individual historical authorship, the purpose of the range-related modification, and precise development order remain unknown. The recovered binaries are preserved without changing the maintained branch.
+
+The import sequence follows observed source modification times (UTC), not a verified original development chronology. Distinct variants with uncertain lineage remain accessible under their original filenames; the two same-named `Thermopower-v2.vi` files are separated by source collection (`ij255` and `ms2343vis`) rather than assumed to supersede one another. The recovered `- Copy` filename is retained because supersession and functional equivalence are unproven. These are archival binaries, not dependency-relinked runnable projects. LabVIEW writer versions describe serialized format, not the date of development.
+
+| Source modified (UTC) | Original Drive path relative to `Agilent 415X (sort)` | Archive path | LabVIEW writer | Bytes | Import commit |
+| --- | --- | --- | --- | ---: | --- |
+| 2017-03-08T10:14:41.589Z | `Cryo Rig/SPA labview Programmes/Thermopower-Sampling.vi` | `Thermopower/Thermopower-Sampling.vi` | 2013 SP1 | 86112 | This import |
+
+### Resource comparisons
+
+- **`Thermopower/Thermopower-Sampling.vi`:** The Cryo sampling program has a substantially smaller decoded block diagram (95,399 bytes) than the other recovered thermopower frontends (approximately 183–185 kB). Its panel and default-data resources also differ. Treat it as a separate implementation; precise functionality remains unverified.
+
+All imported binary bytes are unchanged; SHA-256 checksums of this tree are recorded in `SHA256SUMS`. The related maintained and old versions have distinct binary contents. Differences in serialized resources do not establish functional differences or support changing the maintained code.
+
 ## Verification and limitations
 
 Every original binary was checked against the source SHA-256 and corresponding Git blob ID. `SHA256SUMS` lists the current archival snapshot; earlier exact files are preserved in Git history under the same filename. All historical files are retained without modifying their internal VI dependency links. The old and new drivers are archived separately or maintained in the existing repository; this branch is an archival collection, not a guaranteed runnable project. Native LabVIEW loading, VI Compare, dependency resolution, execution and hardware behavior have not been tested. Resource serialization differences alone are not proof of functional differences.
