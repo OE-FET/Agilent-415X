@@ -1,46 +1,28 @@
-# Agilent-415X
-A LabVIEW based driver for Agilent 415X series Semiconductor Parameter Analyzers. Created with LabVIEW 2019 SP1.
+# Historical standalone Agilent 415X frontends
 
-- The "Driver" folder contains the official NI VI files, and their modified versions. The "Custom" folder contains the custom VI files written by the OE-FET group, which are organized in sub-folders based on their category and application.
+This archival branch preserves original recovered standalone `Frontend.vi` files controlling the Agilent 4155C/415X semiconductor parameter analyzer through group-developed LabVIEW helper VIs. These are distinct binaries, not replacements for the maintained frontends on [master](https://github.com/OE-FET/Agilent-415X/tree/master).
 
-- The "Microfluidics" folder contains VIs which combine Agilent 4155/4156 SPAs with SPM pump with the SPM OEM syringe pump from [Advanced Microfluidics](https://amf.ch/). The scripts intended to be run with the custom *pump-specific* VI are in the [SPM Pump Scripts](https://github.com/OE-FET/SPM-Pump-Scripts/) repository.
+## Source snapshots
 
-## Historical SPA libraries
+Original paths are relative to the recovered `Agilent 415X (sort)` Drive folder. The sequence follows observed file modification timestamps (UTC); these are not verified historical development dates or Git author dates. Exact authorship, original development sequence, and functional equivalence are not established. Each import stores the original binary under the unchanged name `Frontend.vi`; only the most recently imported binary occupies this branch's working tree. 
 
-The [historical-versions](https://github.com/OE-FET/Agilent-415X/tree/historical-versions) branch preserves 17 distinct legacy LabVIEW library (LLB) snapshots from the group's laboratory computers; [historical-illig](https://github.com/OE-FET/Agilent-415X/tree/historical-illig) preserves Steffen Illig's single-`Frontend.vi` modification separately. The existing LabVIEW 2019 SP1 project on `master` remains the maintained reference. The original code was developed by members of the OE-FET group; legacy filenames also identify Ian and Kee's four-point probe frontends. Exact individual authorship and original commit dates are not established.
+| Source modified (UTC) | Original relative path | LabVIEW writer | Bytes | Import commit |
+| --- | --- | --- | ---: | --- |
+| 2015-03-18T07:46:21.383Z | `Cryo Rig/SPA labview Programmes/Frontend.vi` | 2013 SP1 | 76800 | [0c8a87a](https://github.com/OE-FET/Agilent-415X/tree/0c8a87a8f53f8ddd4768e75b172a30604a9c47a6) |
+| 2017-05-18T08:52:32.000Z | `Low-Noise Rig/ms2343vis/Current version/Frontend.vi` | 2013 SP1 | 131528 | [3ce5d2b](https://github.com/OE-FET/Agilent-415X/tree/3ce5d2bb5d05a89c9054506f41425d14940d0250) |
+| 2018-06-20T09:21:48.842Z | `Frontend.vi` | 2013 | 130884 | This import |
 
-Each archive commit contains the original individual VIs and controls at stable filenames. Identical files share Git blobs: 1,082 member occurrences (1,072 VIs and 10 controls) across 18 distinct LLBs are represented by 508 distinct original binaries (502 VI binaries and six control binaries). The snapshot order is an archival reconstruction based on shared code and stored LabVIEW writer versions, not a verified development chronology.
+## Observed differences
 
-The original LLB can also be restored byte-for-byte from each checkout: `python restore_llb.py restored.llb`. The compact `llb-layout.json` preserves original source aliases, per-member SHA-256 hashes, layout and container-only bytes without retaining duplicate VI payloads. Every restored archive was compared byte-for-byte with its original and every archived Git tree was verified against the member manifest. The layout preserves the original container and metadata; standalone VI dependency relinking, LabVIEW runtime behavior and hardware testing have not been verified.
+- **2015-03-18:** Import the 2015 Cryo Rig file as an original standalone snapshot. The dependency records, decoded diagram and panel are present; the default-data resource is only 216 bytes, and the node/subobject identity records found in the later files are absent. Native loading and the reason for these serialization differences are unverified.
+- **2017-05-18:** The 2017 Low-Noise file preserves a closely related diagram and panel, with substantially larger default data (15,683 bytes versus 216), additional identity records, and links to SPA program Mar2009.llb instead of the Cryo standalone folder. The source modification date does not demonstrate original development order.
+- **2018-06-20:** The 2018 root copy shares NUID, SUID, BNID and connector-panel records with the 2017 Low-Noise copy. Printable diagram strings match, but decoded diagram, panel, defaults and dependency-link records differ. The root copy's panel contains Drain voltage /V where the Low-Noise copy contains Gate voltage /V; references point to New SPA program rev2 Mar07.llb. The writer version changes from 2013 SP1 to 2013; functional equivalence and the origin of serialized changes are not established.
 
-| Snapshot | Members | Archived commit |
-| --- | ---: | --- |
-| New SPA program-2 | 49 | [ef75a12](https://github.com/OE-FET/Agilent-415X/tree/ef75a12c64fc821b1c4e4915c7629c48820e2766) |
-| New SPA program | 51 | [6d2100a](https://github.com/OE-FET/Agilent-415X/tree/6d2100a6ff366fe946091a9998e3d5ba8fe14197) |
-| New SPA program rev Mar07 | 50 | [ba965d6](https://github.com/OE-FET/Agilent-415X/tree/ba965d654ccf30db8d7556fdb734385606d37fa8) |
-| New SPA program rev2 Mar07 (New Folder) | 53 | [14beca0](https://github.com/OE-FET/Agilent-415X/tree/14beca0e1f61d5e17522f5bbcb83056b85ef444d) |
-| New SPA program rev2 Mar07 Mod Feb14-illig | 53 | [596627c](https://github.com/OE-FET/Agilent-415X/tree/596627ca6bca50e8670e03f0ba8e65e91048df05) |
-| New SPA program rev2 Mar07 (Testing / Low-Noise) | 53 | [b173484](https://github.com/OE-FET/Agilent-415X/tree/b1734844b4b765294b00216edf717636455e062d) |
-| New SPA program rev2 Mar07 (Low-Noise, New Folder) | 53 | [d6f7c97](https://github.com/OE-FET/Agilent-415X/tree/d6f7c9702b09132d197a81654f1734316fca538a) |
-| New SPA program rev2 Mar07 (root) | 56 | [f4b33c2](https://github.com/OE-FET/Agilent-415X/tree/f4b33c21fa8f4848b4c5c628f7e6fb9ae30ab211) |
-| SPA program Feb2008 | 60 | [891acf3](https://github.com/OE-FET/Agilent-415X/tree/891acf3256e5defa5d70bcc210c5f72e915b6aa0) |
-| SPA program Mar2009 (original 7.1) | 66 | [e86b8ea](https://github.com/OE-FET/Agilent-415X/tree/e86b8eadc76495a6b8730f32ff60bbc082ae7a95) |
-| SPA program Apr2011 | 67 | [803a4b7](https://github.com/OE-FET/Agilent-415X/tree/803a4b708537daa4dcb6a78a8186cf38a6bbb154) |
-| SPA program May2012 | 66 | [c621268](https://github.com/OE-FET/Agilent-415X/tree/c6212680f34ccb37643dbc179096a8f39152858d) |
-| SPA program Mar2009 (Low-Noise) | 67 | [c8f4700](https://github.com/OE-FET/Agilent-415X/tree/c8f4700b4247ad1b1207675bb4e1a513c24f3415) |
-| SPA program Mar2009 (conductivity) | 66 | [7230a06](https://github.com/OE-FET/Agilent-415X/tree/7230a0684ea48285549220fd19f748a96982a7d6) |
-| SPA program Mar2009 (Cryo) | 68 | [97bd113](https://github.com/OE-FET/Agilent-415X/tree/97bd11377643c0af7078abdc8dca2ade9ec1e465) |
-| SPA program Mar2009 (Testing) | 68 | [ae131c0](https://github.com/OE-FET/Agilent-415X/tree/ae131c01c8f811640e1156736d3b60b94a16d57d) |
-| SPA program Mar2009 (Cryo Programmes) | 68 | [87f5307](https://github.com/OE-FET/Agilent-415X/tree/87f5307b7459dfe44eb03e496d9b07b38d12b205) |
-| SPA program Mar2009 (root, LabVIEW 16) | 68 | [8bdff36](https://github.com/OE-FET/Agilent-415X/tree/8bdff36b0d0a5fa2e36394ca3f228e5398be8886) |
+The 2017 and 2018 decoded block diagrams contain 140,650 and 140,646 bytes and their front panels 151,375 and 151,325 bytes, respectively. Approximately 99% of sampled 32-byte diagram windows (stride 64 bytes) from either file occur somewhere in the other; this is a byte-level containment measure rather than a semantic LabVIEW comparison. Both default-data sections contain 15,683 bytes but are not identical. The 2015 copy has 139,037 diagram bytes and 147,276 panel bytes, with about 90% of sampled diagram windows occurring in either later copy. This supports a closely related development lineage but does not establish whether the differences represent actual functional changes, configuration changes or resaves.
 
-The March 2007 rev2 family introduced additional display configuration and specialized frontends. The March 2009 family expanded current/voltage/pulsed stress and sampling functionality. Several LabVIEW 10, 13 and 16 copies appear to be upgrades or rig-specific resaves; matching diagram structures do not prove identical functionality or default instrument settings. Distinct binaries and configurations were therefore preserved rather than discarded.
+## Dependencies and opening a snapshot
 
-## Earlier instrument and current-versus-time libraries
-
-The [historical-legacy-drivers](https://github.com/OE-FET/Agilent-415X/tree/historical-legacy-drivers) branch preserves the original HP 4145B SPA library (13 VIs), the current-versus-time SPA driver library (17 VIs), and the original pulsed bias stress instructions. Both libraries were restored byte-for-byte from the extracted VI collections and their compact layout records. They are independent archival collections, not replacements for the maintained 415X project. Their original copies were also identified in older history of the [HP 4192A LF Impedance Analyzer repository](https://github.com/OE-FET/HP-4192A-LF-Impedance-Analyzer).
-
-## Historical standalone SPA 4155C programs
+All 14 explicitly identified project-specific helper VI names exist in the relevant historical archives. The saved link records identify the following source directory or LLB names, and the corresponding candidate dependency snapshots are already preserved within this repository. The exact linked binary versions cannot be determined from names alone.
 
 The [historical-spa-4155c-programs](https://github.com/OE-FET/Agilent-415X/tree/historical-spa-4155c-programs) branch preserves four original standalone VI directories from the group's cryogenic and low-noise setups. All 290 original file occurrences represent 139 distinct VI binaries: seven were already present in the earlier LLB snapshots. Each import commit preserves original filenames and bytes and includes a SHA-256 inventory; all four Git trees were checked against the Drive inventories.
 
