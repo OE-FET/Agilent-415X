@@ -42,6 +42,20 @@ The import sequence follows observed source modification times (UTC), not a veri
 
 All imported binary bytes are unchanged; SHA-256 checksums of this tree are recorded in `SHA256SUMS`. The related maintained and old versions have distinct binary contents. Differences in serialized resources do not establish functional differences or support changing the maintained code.
 
+## Sensor resistance and Seebeck sensor calibration
+
+These recovered programs concern thermoelectric sensor calibration and resistance measurements in the Cryo and Low-Noise Rigs. The maintained reference remains the [Agilent 415X thermoelectric folder](https://github.com/OE-FET/Agilent-415X/tree/master/Custom/Thermoelectrics); related older programs remain in [Old versions/Thermoelectrics](https://github.com/OE-FET/Agilent-415X/tree/master/Old%20versions/Thermoelectrics). No changes to those files are made in this archive. The import sequence follows original source modification times (UTC), not a verified development chronology. Because the two same-named sampling VIs are not byte-identical and exhibit different internal identities and resource contents, preserve them separately by source rig, retaining original filenames. The sweep and calibration implementations and the named sampling variants are also independently retained. Individual authorship and exact historical relationships are not established.
+
+| Source modified (UTC) | Original path relative to `Agilent 415X (sort)` | Archive path | LabVIEW writer | Bytes | Import commit |
+| --- | --- | --- | --- | ---: | --- |
+| 2016-04-29T09:23:09.677Z | `Cryo Rig/SPA labview Programmes/Sensor-Resistance-Sweep.vi` | `Sensor resistance and Seebeck/Cryo/Sensor-Resistance-Sweep.vi` | 2013 SP1 | 95151 | This import |
+
+### Resource comparisons
+
+- **`Sensor resistance and Seebeck/Cryo/Sensor-Resistance-Sweep.vi`:** Embedded labels and dependency links refer to sweep configuration and two-point platinum/gold sensor resistance (SMU1 and SMU2), heater voltage and power. Preserve as a distinct sweep implementation, not a superseded sampling version.
+
+Similarity percentages are descriptive byte-sequence alignment ratios (Python SequenceMatcher with autojunk enabled) for decoded LabVIEW resources, not semantic code equivalence or measurements of program functionality. The very close diagrams and panels, matched identity and repeated pattern of small diagram/panel length increases across the three Low-Noise source/repository pairs support a probable LabVIEW 2013-to-2016 conversion or resave; they do not establish that all differences arose from conversion, especially given the distinct serialized default-data records. Embedded labels and dependency references identify apparent measurement roles but are not substitutes for native LabVIEW inspection, dependency relinking or instrument tests.
+
 ## Verification and limitations
 
 Every original binary was checked against the source SHA-256 and corresponding Git blob ID. `SHA256SUMS` lists the current archival snapshot; earlier exact files are preserved in Git history under the same filename. All historical files are retained without modifying their internal VI dependency links. The old and new drivers are archived separately or maintained in the existing repository; this branch is an archival collection, not a guaranteed runnable project. Native LabVIEW loading, VI Compare, dependency resolution, execution and hardware behavior have not been tested. Resource serialization differences alone are not proof of functional differences.
