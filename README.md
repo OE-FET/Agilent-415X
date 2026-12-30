@@ -66,6 +66,26 @@ These recovered programs concern thermoelectric sensor calibration and resistanc
 
 Similarity percentages are descriptive byte-sequence alignment ratios (Python SequenceMatcher with autojunk enabled) for decoded LabVIEW resources, not semantic code equivalence or measurements of program functionality. The very close diagrams and panels, matched identity and repeated pattern of small diagram/panel length increases across the three Low-Noise source/repository pairs support a probable LabVIEW 2013-to-2016 conversion or resave; they do not establish that all differences arose from conversion, especially given the distinct serialized default-data records. Embedded labels and dependency references identify apparent measurement roles but are not substitutes for native LabVIEW inspection, dependency relinking or instrument tests.
 
+## Platinum thermometer and measurement timing
+
+The recovered platinum thermometer files are attributed to the original development work of Gueorgui O. (George) Nikiforov, based on Dimitrios Simatos's recollection of the laboratory software. The authorship of these particular saved revisions and any subsequent modifications is not independently established. The timing VIs have unknown authorship. The related publication is:
+
+- Nikiforov, G. O., Venkateshvaran, D., Mooser, S., Meneau, A., Strobel, T., Kronemeijer, A., Jiang, L., Lee, M. J., and Sirringhaus, H. (2016). [Current-Induced Joule Heating and Electrical Field Effects in Low Temperature Measurements on TIPS Pentacene Thin Film Transistors](https://doi.org/10.1002/aelm.201600163). *Advanced Electronic Materials*, **2**(12), 1600163.
+
+The study measured the channel temperature of TIPS-pentacene thin-film transistors during current–voltage measurements using an embedded platinum resistance thermometer at cryostat base temperatures from 20 to 300 K. It provides scientific context for the thermometer programs and the risk of self-heating bias in temperature-dependent electrical measurements, but does not independently identify the author of an individual VI or demonstrate that any particular recovered binary was used in the published experiments.
+
+The Cryo and Low-Noise thermometer variants are preserved in separate source-rig directories; the two timing VIs are preserved in their own group. All recovered files report LabVIEW 2013 SP1 writer metadata. Original modification timestamps determine import order, not a verified development chronology. The maintained software is unchanged.
+
+| Source modified (UTC) | Original path relative to `Agilent 415X (sort)` | Archive path | LabVIEW writer | Bytes | Import commit |
+| --- | --- | --- | --- | ---: | --- |
+| 2016-01-29T11:31:25.579Z | `Cryo Rig/SPA labview Programmes/Pt_Thermometer_IVcurves.vi` | `Platinum thermometer/Cryo/Pt_Thermometer_IVcurves.vi` | 2013 SP1 | 146487 | This import |
+
+### Resource comparisons
+
+- **`Platinum thermometer/Cryo/Pt_Thermometer_IVcurves.vi`:** The Cryo `Pt_Thermometer_IVcurves.vi` has a substantially different decoded block diagram (25,756 bytes) from the Low-Noise copy (21,511 bytes), despite both reporting LabVIEW 2013 SP1. Their diagram and front-panel byte-sequence alignment ratios are 57.791% and 74.308%; the connector-panel record matches but the NUID, SUID and BNID identity records differ. Both include hot/cold platinum thermometer references; the Cryo copy labels SMU1/SMU2 as hot and SMU3/SMU4 as cold (SMU: source-measure unit). The Cryo copy also differs substantially from the maintained LabVIEW 2016 thermometer VI. These differences justify preserving the Cryo version independently; exact circuit configuration and functional differences are unverified.
+
+As above, similarity percentages describe serialized byte sequences, not functional equivalence; the native LabVIEW programs and hardware have not been tested. The four original files are distinct from the previously inspected repository binaries.
+
 ## Verification and limitations
 
 Every original binary was checked against the source SHA-256 and corresponding Git blob ID. `SHA256SUMS` lists the current archival snapshot; earlier exact files are preserved in Git history under the same filename. All historical files are retained without modifying their internal VI dependency links. The old and new drivers are archived separately or maintained in the existing repository; this branch is an archival collection, not a guaranteed runnable project. Native LabVIEW loading, VI Compare, dependency resolution, execution and hardware behavior have not been tested. Resource serialization differences alone are not proof of functional differences.
