@@ -26,13 +26,15 @@ The import sequence follows observed source modification times (UTC), not a veri
 | --- | --- | --- | --- | ---: | --- |
 | 2017-03-08T10:14:41.589Z | `Cryo Rig/SPA labview Programmes/Thermopower-Sampling.vi` | `Thermopower/Thermopower-Sampling.vi` | 2013 SP1 | 86112 | [9922ebe](https://github.com/OE-FET/Agilent-415X/tree/9922ebeb0f0e52b5acee8ac91ed33df46d435c40) |
 | 2018-12-02T12:14:30.994Z | `Low-Noise Rig/ij255/Thermopower-v2.vi` | `Thermopower/ij255/Thermopower-v2.vi` | 2013 | 102886 | [4f450b7](https://github.com/OE-FET/Agilent-415X/tree/4f450b761a92309cc614924254451e5bd1d8e2f1) |
-| 2019-02-18T18:00:55.351Z | `Low-Noise Rig/ms2343vis/Current version/Thermopower-v2.vi` | `Thermopower/ms2343vis/Thermopower-v2.vi` | 2016 | 133394 | This import |
+| 2019-02-18T18:00:55.351Z | `Low-Noise Rig/ms2343vis/Current version/Thermopower-v2.vi` | `Thermopower/ms2343vis/Thermopower-v2.vi` | 2016 | 133394 | [1aad499](https://github.com/OE-FET/Agilent-415X/tree/1aad4993a61d0db1d78274220bdaf9b46a572bcd) |
+| 2019-02-18T18:12:39.481Z | `Low-Noise Rig/ms2343vis/Current version/Thermopower-v2_SMU1noRangespec.vi` | `Thermopower/ms2343vis/Thermopower-v2_SMU1noRangespec.vi` | 2016 | 132570 | This import |
 
 ### Resource comparisons
 
 - **`Thermopower/Thermopower-Sampling.vi`:** The Cryo sampling program has a substantially smaller decoded block diagram (95,399 bytes) than the other recovered thermopower frontends (approximately 183–185 kB). Its panel and default-data resources also differ. Treat it as a separate implementation; precise functionality remains unverified.
 - **`Thermopower/ij255/Thermopower-v2.vi`:** The ij255 copy has matching decoded default data, type-map and connector-panel resources with the maintained repository's old `Thermopower-v2-SMU1ar-withnVmeter.vi`, but different saved diagrams, panels and dependency links; it is not an exact duplicate. Its relationship to the Low-Noise ms2343vis copy of the same name is not established.
 - **`Thermopower/ms2343vis/Thermopower-v2.vi`:** The ms2343vis base copy was stored by LabVIEW 2016. Preserve it separately from the LabVIEW 2013 ij255 same-name file because identity, diagrams, panels and defaults differ and direct lineage is not established.
+- **`Thermopower/ms2343vis/Thermopower-v2_SMU1noRangespec.vi`:** The underscore-named `SMU1noRangespec` variant shares the decoded dependency-link records LIbd and LIvi and connector-panel resource with the ms2343vis base copy, but differs in decoded diagram, panel and default data even though both report LabVIEW 2016.
 
 All imported binary bytes are unchanged; SHA-256 checksums of this tree are recorded in `SHA256SUMS`. The related maintained and old versions have distinct binary contents. Differences in serialized resources do not establish functional differences or support changing the maintained code.
 
