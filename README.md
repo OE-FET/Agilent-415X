@@ -1,24 +1,17 @@
-# Historical Agilent 415X SPA library — snapshot B
+# Historical Agilent 415X SPA measurement libraries
 
-This is an archival checkout, not the maintained LabVIEW 2019 SP1 project on `master`. The Git parent/order records the archival import, not verified original development chronology or authorship.
+Earlier group-developed LabVIEW libraries for semiconductor parameter analyzer control, including transistor output and transfer measurements, quasi-static capacitance–voltage, four-point probe measurements, voltage/current/pulsed stress, sampling and data export. Open the appropriate `Frontend.vi`, `Frontend FPP.vi` or text-control VI for the intended measurement.
 
-**Original library:** `SPA program Mar2009.llb`
+The branch preserves 17 distinct historical LLB snapshots in its commit history, including March 2007 and March 2009 library families. The branch tip contains the March 2009 library family, largely saved in LabVIEW 2016. Steffen Illig's separate variant is on [historical-illig](https://github.com/OE-FET/Agilent-415X/tree/historical-illig). Use a LabVIEW installation compatible with the selected snapshot, the analyzer and compatible communication support.
 
-**Source locations (relative to the former Drive collection):**
-- `SPA program Mar2009.llb`
+This is an independent historical snapshot. For the maintained LabVIEW 2019 SP1 project, use [master](https://github.com/OE-FET/Agilent-415X/tree/master); do not merge this branch into it. Native LabVIEW loading, dependency relinking and hardware operation have not been verified.
 
-**Original LLB SHA-256:** `cf20775f5f798b3e9b3549a1f108cd0ef97a743f09e9945152b6ccabf397a45c`
+## Restoring the original VI library
 
-**Archive members:** 68 (all original filenames and bytes preserved).
-
-Root March 2009 snapshot predominantly LabVIEW 16: 16 identical members relative to O, 52 different writers; all 52 preserve diagram object identities and signal records; 18 have identical decoded block diagrams and front panels.
-
-## Exact restoration
-
-The extracted VIs and controls are the source files. `llb-layout.json` retains the original member inventory, byte hashes, storage offsets, compression metadata and compressed container-only bytes; it does not retain duplicate VI payloads. To recreate the original LLB, run with Python 3:
+The extracted VIs and controls can be inspected individually. To reconstruct the original LabVIEW library (LLB) byte-for-byte, run with Python 3 from the library directory:
 
 ```sh
 python restore_llb.py restored.llb
-````
+```
 
-The helper verifies every member and refuses to overwrite an existing output; the resulting LLB must match the original SHA-256. Restoration was tested against the downloaded original. Standalone VI dependency relinking, actual LabVIEW loading, functional VI Compare and instrument testing have not been performed. Do not treat suspected save-version/layout-only differences as proven functional equivalence.
+The helper uses `llb-layout.json`, verifies every member and the output hash, and refuses to overwrite an existing file. Exact restoration was verified during archival. This does not establish runtime compatibility.
