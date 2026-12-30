@@ -7,7 +7,7 @@ LabVIEW instrument drivers and measurement applications for the Agilent 415X ser
 | Application | Start here |
 | --- | --- |
 | Transistor output and transfer characteristics, voltage/current sweeps | [Frontend v3.0.vi](Custom/Front-ends/Frontend%20v3.0.vi) |
-| Four-point probe conductivity and van der Pauw measurements | [Four-point probe frontends](Custom/Front-ends), including Kee's and Ian's variants |
+| Four-point probe conductivity and van der Pauw measurements | [Four-point probe frontends](Custom/Front-ends), including Keehoon Kang's and Ian Jacobs's variants |
 | Automated measurement sequences, bias stress, pulsed stress and time-dependent sampling | [Text control](Custom/Text%20control) |
 | Thermopower, saturation transfer, platinum resistance thermometry and sensor resistance | [Thermoelectrics](Custom/Thermoelectrics) |
 | Measurements coordinated with fluid delivery | [Microfluidics](Custom/Microfluidics); see also [SPM pump scripts](https://github.com/OE-FET/SPM-Pump-Scripts/) |
@@ -34,7 +34,7 @@ The retired DLL-dependent HP4156b wrappers are not needed by the maintained proj
 
 ## Scientific context and acknowledgments
 
-The custom software was developed by members of the OE-FET group, building on the instrument driver. Named conductivity variants credit Kee and Ian; Lianglun Lai's and Steffen Illig's variants are preserved in the historical branches. Exact individual authorship of all VIs is not established. George Nikiforov is credited with original platinum thermometer development based on recollection of the laboratory software; the precise authorship of individual saved revisions is unverified.
+The custom software was developed by members of the OE-FET group, building on the instrument driver. Named conductivity variants credit Keehoon Kang (Kee) and Ian Jacobs (Ian); Lianglun Lai's and Steffen Illig's variants are preserved in the historical branches. Exact individual authorship of all VIs is not established. George Nikiforov is credited with original platinum thermometer development based on recollection of the laboratory software; the precise authorship of individual saved revisions is unverified.
 
 For the motivation for platinum resistance thermometry during electrical measurements, see Nikiforov, G. O., Venkateshvaran, D., Mooser, S., Meneau, A., Strobel, T., Kronemeijer, A., Jiang, L., Lee, M. J., and Sirringhaus, H. (2016). [Current-Induced Joule Heating and Electrical Field Effects in Low Temperature Measurements on TIPS Pentacene Thin Film Transistors](https://doi.org/10.1002/aelm.201600163). *Advanced Electronic Materials*, **2**(12), 1600163. The paper discusses self-heating in temperature-dependent device measurements; it does not establish that a particular archived VI was used.
 
